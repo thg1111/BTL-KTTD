@@ -1,0 +1,9 @@
+selenium
+pytest
+pytest-xdist
+pytest-html
+allure-pytest
+webdriver-manager
+pandas
+openpyxl
+python-dotenv
