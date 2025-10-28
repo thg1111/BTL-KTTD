@@ -1,0 +1,1 @@
+ERROR    tests.test_register:test_register.py:33 Test failed: 'RegisterPage' object has no attribute 'success_indicator'

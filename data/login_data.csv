@@ -1,0 +1,9 @@
+username,password,expected,note
+thuonghoailuu24@gmail.com,thghoailuu24,success
+thuonghoailuu24@gmail.com,WrongPass,fail
+not_exist@example.com,AnyPass123,fail
+,SomePass,fail
+thuonghoailuu24@gmail.com,,fail
+invalid_email_format,SomePass,fail
+thuonghoailuu24@gmail.com,short,fail
+   ,   ,fail

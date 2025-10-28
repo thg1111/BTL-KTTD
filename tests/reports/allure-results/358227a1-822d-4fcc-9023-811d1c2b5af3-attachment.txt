@@ -1,0 +1,2 @@
+ERROR    tests.test_search:test_search.py:46 Test failed: No result message for invalid query: abcdefghij
+assert None is not None
